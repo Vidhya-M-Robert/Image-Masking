@@ -341,7 +341,7 @@ export default function Home() {
     {
       label: "Maximum Power Output",
       value: result?.maxPowerOutput != null
-        ? `${result.maxPowerOutput} kW`
+        ? `${result.maxPowerOutput} bhp`
         : null,
     },
   ];
